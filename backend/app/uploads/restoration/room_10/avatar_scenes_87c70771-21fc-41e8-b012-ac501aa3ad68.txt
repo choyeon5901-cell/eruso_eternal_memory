@@ -1,0 +1,3 @@
+file 'C:/GitHub/04-01. eruso_eternal_memory/backend/app/uploads/restoration/room_10/961dfc75-c565-4eba-ada5-02e810693b6c_KakaoTalk_20260514_140140966.jpg'
+duration 4
+file 'C:/GitHub/04-01. eruso_eternal_memory/backend/app/uploads/restoration/room_10/961dfc75-c565-4eba-ada5-02e810693b6c_KakaoTalk_20260514_140140966.jpg'

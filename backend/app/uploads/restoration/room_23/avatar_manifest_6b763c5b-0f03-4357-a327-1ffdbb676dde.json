@@ -1,0 +1,11 @@
+{
+  "title": "dn5901 AI memorial avatar package",
+  "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+  "concept_description": "유재석 말투로 만들어줘",
+  "scene_count": 1,
+  "outputs": [
+    "mp4_video",
+    "uploaded_voice_track",
+    "avatar_manifest"
+  ]
+}

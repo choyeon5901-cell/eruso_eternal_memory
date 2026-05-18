@@ -1,0 +1,13 @@
+{
+  "title": "dn5901 AI memorial avatar package",
+  "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+  "concept_description": "차분한 말투",
+  "situation_description": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사",
+  "avatar_script_text": "안녕하세요 잘지내시죠...저도 좋은곳에 와서 잘 지냅니다. ",
+  "scene_count": 1,
+  "outputs": [
+    "mp4_video",
+    "uploaded_voice_track",
+    "avatar_manifest"
+  ]
+}
