@@ -1,0 +1,4 @@
+ALTER TABLE users
+ADD COLUMN phone VARCHAR(20),
+ADD COLUMN provider VARCHAR(50),
+ADD COLUMN provider_id VARCHAR(255);

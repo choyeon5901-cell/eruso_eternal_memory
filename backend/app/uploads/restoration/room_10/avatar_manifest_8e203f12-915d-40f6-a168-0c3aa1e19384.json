@@ -1,0 +1,13 @@
+{
+  "title": "임실호국원 AI memorial avatar package",
+  "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+  "concept_description": "따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요.",
+  "situation_description": "지리산 노고단에서",
+  "avatar_script_text": "좋구나...나의 지리산아....다시 와보았다...그리웠다",
+  "scene_count": 1,
+  "outputs": [
+    "mp4_video",
+    "uploaded_voice_track",
+    "avatar_manifest"
+  ]
+}

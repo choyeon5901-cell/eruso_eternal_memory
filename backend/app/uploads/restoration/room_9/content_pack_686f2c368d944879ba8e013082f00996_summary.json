@@ -1,0 +1,74 @@
+{
+  "status": "completed",
+  "package_type": "ai_multimedia_memorial_pack",
+  "title": "임실호국원 AI 추모 콘텐츠 팩",
+  "room_title": "임실호국원",
+  "mood": "warm",
+  "mood_label": "따뜻하게",
+  "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+  "llm": {
+    "provider": "local_template",
+    "enabled": false,
+    "prompt": "너는 유저의 그리운 마음을 위로하는 전문 추모 문장가야. 유저가 제공한 키워드를 바탕으로, 지나치게 신파적이지 않으면서도 가슴을 울리는 정제된 추모 서사시를 3줄 이내로 작성해 줘. 각 줄은 36자 안팎으로 짧고 품위 있게 써. 대상: 임실호국원님. 무드: 따뜻하게. 기억: 가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+    "guardrail": "3줄 이내, 과한 신파 금지, 품위 있는 추모 문장"
+  },
+  "poem_lines": [
+    "임실호국원님과 함께 웃던 가족 여행 사진과 함께 나눈...의 순간은",
+    "시간이 지나도 가족의 마음 안에 따뜻합니다.",
+    "오늘도 그 사랑을 나누며 서로의 안부를 챙깁니다."
+  ],
+  "cardnews": {
+    "title": "AI 추모 캘리그래피 카드",
+    "image_url": "uploads/restoration/room_9/content_pack_686f2c368d944879ba8e013082f00996_card.png",
+    "download_filename": "content_pack_686f2c368d944879ba8e013082f00996_card.png",
+    "format": "png",
+    "size": "1080x1350"
+  },
+  "playlist": {
+    "summary": "임실호국원님과의 기억을 따뜻하게 담는 acoustic memorial ballad instrumental 구성입니다.",
+    "genre": "acoustic memorial ballad instrumental",
+    "tempo": "72 BPM",
+    "instruments": [
+      "soft piano",
+      "nylon guitar",
+      "warm strings",
+      "light brush percussion",
+      "soft acoustic guitar",
+      "subtle room ambience"
+    ],
+    "tracks": [
+      {
+        "title": "따뜻한 식탁의 오후",
+        "duration": "0:30",
+        "role": "카드뉴스 배경"
+      },
+      {
+        "title": "가족 앨범 위의 빛",
+        "duration": "0:30",
+        "role": "모바일 추모 앨범"
+      },
+      {
+        "title": "다시 건네는 안부",
+        "duration": "0:30",
+        "role": "QR 공유 미니 페이지"
+      }
+    ],
+    "generation_prompt": "Create a 30 to 60 second instrumental memorial theme for 임실호국원. Mood: 따뜻하게. Memory context: 가족 여행 사진과 함께 나눈 따뜻한 식사 시간. Genre: acoustic memorial ballad instrumental. Tempo: 72 BPM. Instruments: soft piano, nylon guitar, warm strings, light brush percussion, soft acoustic guitar, subtle room ambience. No vocals, no dramatic climax, warm and respectful ending.",
+    "future_api": "Lyria 등 음악 생성 API 연동 시 이 프롬프트로 고유 추모 연주곡을 생성한다."
+  },
+  "share": {
+    "page_url": "http://localhost:3100/memorial/9",
+    "qr_url": "uploads/restoration/room_9/content_pack_686f2c368d944879ba8e013082f00996_qr.png",
+    "qr_payload": "http://localhost:3100/memorial/9",
+    "kakao_share_url": "https://sharer.kakao.com/talk/friends/picker/link?url=http%3A//localhost%3A3100/memorial/9",
+    "kakao_share_text": "임실호국원님을 기억하는 디지털 추모 앨범입니다. http://localhost:3100/memorial/9"
+  },
+  "gallery": [],
+  "storage": {
+    "mode": "local_uploads",
+    "output_dir": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9",
+    "summary_path": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\content_pack_686f2c368d944879ba8e013082f00996_summary.json",
+    "commercial_note": "상용화 시 S3 또는 네이버 클라우드 Object Storage로 미디어 파일을 분리한다."
+  },
+  "created_at": "2026-05-18T13:53:04+0900"
+}

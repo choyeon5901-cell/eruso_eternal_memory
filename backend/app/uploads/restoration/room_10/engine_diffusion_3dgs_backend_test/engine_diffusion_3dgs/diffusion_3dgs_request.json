@@ -1,0 +1,34 @@
+{
+  "provider": "diffusion_3dgs",
+  "room_title": "임실호국원",
+  "goal": "Generate a spatially consistent full-body memorial avatar video, not a mouth-only talking head.",
+  "source_image": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\122be0c6-b160-4e5c-8eaf-2ea9af4728ca_KakaoTalk_20260514_140140966.jpg",
+  "reference_images": [
+    "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\122be0c6-b160-4e5c-8eaf-2ea9af4728ca_KakaoTalk_20260514_140140966.jpg"
+  ],
+  "driven_audio": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\894f8d2b-72df-4d79-969a-ab11eaec87b9_남자웃음소리.wav",
+  "metadata": {
+    "case": "backend_adapter_smoke"
+  },
+  "options": {
+    "motion_scope": "full_body",
+    "body_motion": true,
+    "camera_path": "gentle_orbit",
+    "spatial_consistency": "depth_pose_temporal",
+    "renderer": "3d_gaussian_splatting",
+    "diffusion_steps": "28",
+    "guidance_scale": "4.5",
+    "identity_lock": "high"
+  },
+  "expected_outputs": {
+    "video": "mp4",
+    "scene": [
+      "ply",
+      "splat",
+      "ksplat",
+      "glb",
+      "gltf"
+    ],
+    "contract": "The newest MP4 under output_dir is treated as the final avatar video."
+  }
+}

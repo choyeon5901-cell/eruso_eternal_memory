@@ -1,0 +1,3 @@
+file 'C:/GitHub/eruso_eternal_memory/backend/app/uploads/restoration/room_24/f333eff7-50cb-49fa-ae4f-1e4a726164da_test.jpg'
+duration 4
+file 'C:/GitHub/eruso_eternal_memory/backend/app/uploads/restoration/room_24/f333eff7-50cb-49fa-ae4f-1e4a726164da_test.jpg'

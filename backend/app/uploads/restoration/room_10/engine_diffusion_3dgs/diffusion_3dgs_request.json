@@ -1,0 +1,42 @@
+{
+  "provider": "diffusion_3dgs",
+  "room_title": "임실호국원",
+  "goal": "Generate a spatially consistent full-body memorial avatar video, not a mouth-only talking head.",
+  "source_image": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\2eb783a0-3418-4a44-8c05-aa47f7554932_KakaoTalk_20260514_140140966.jpg",
+  "reference_images": [
+    "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\2eb783a0-3418-4a44-8c05-aa47f7554932_KakaoTalk_20260514_140140966.jpg"
+  ],
+  "driven_audio": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\avatar_tts_windows_1253f790-ef3f-4a97-8556-b8e1a24cf845.wav",
+  "metadata": {
+    "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+    "concept_description": "따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요.",
+    "situation_description": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사",
+    "avatar_script_text": "",
+    "driven_script": {
+      "source": "generated_profile",
+      "language": "ko",
+      "text": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사. 임실호국원님을 기억하며, 가족 여행 사진과 함께 나눈 따뜻한 식사 시간의 마음을 따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요. 로 전합니다. 오늘도 가족의 마음 안에서 따뜻하게 기억하겠습니다."
+    }
+  },
+  "options": {
+    "motion_scope": "full_body",
+    "body_motion": true,
+    "camera_path": "gentle_orbit",
+    "spatial_consistency": "depth_pose_temporal",
+    "renderer": "3d_gaussian_splatting",
+    "diffusion_steps": "28",
+    "guidance_scale": "4.5",
+    "identity_lock": "high"
+  },
+  "expected_outputs": {
+    "video": "mp4",
+    "scene": [
+      "ply",
+      "splat",
+      "ksplat",
+      "glb",
+      "gltf"
+    ],
+    "contract": "The newest MP4 under output_dir is treated as the final avatar video."
+  }
+}

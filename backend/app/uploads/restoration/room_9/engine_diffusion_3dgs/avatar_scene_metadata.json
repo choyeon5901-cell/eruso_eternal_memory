@@ -1,0 +1,66 @@
+{
+  "provider": "diffusion_3dgs",
+  "mode": "local_contract_runner",
+  "note": "This runner preserves the backend contract for a diffusion + 3DGS engine. Replace the frame synthesis and 3D reconstruction sections with a trained model to produce true diffusion/3DGS output.",
+  "source_image": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\ac9258df-3a8d-4f7c-bf51-d9abb7260cb0_KakaoTalk_20260514_140140966.jpg",
+  "reference_images": [
+    "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\ac9258df-3a8d-4f7c-bf51-d9abb7260cb0_KakaoTalk_20260514_140140966.jpg"
+  ],
+  "driven_audio": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\avatar_tts_windows_1dd2af29-63ea-4905-a706-74e12fded9f6.wav",
+  "duration_seconds": 27.104172,
+  "renderer": "3d_gaussian_splatting",
+  "spatial_consistency": "depth_pose_temporal",
+  "camera_path": "gentle_orbit",
+  "diffusion_steps": "28",
+  "guidance_scale": "4.5",
+  "identity_lock": "high",
+  "full_body_motion": true,
+  "upstream_manifest": {
+    "provider": "diffusion_3dgs",
+    "room_title": "임실호국원",
+    "goal": "Generate a spatially consistent full-body memorial avatar video, not a mouth-only talking head.",
+    "source_image": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\ac9258df-3a8d-4f7c-bf51-d9abb7260cb0_KakaoTalk_20260514_140140966.jpg",
+    "reference_images": [
+      "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\ac9258df-3a8d-4f7c-bf51-d9abb7260cb0_KakaoTalk_20260514_140140966.jpg"
+    ],
+    "driven_audio": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_9\\avatar_tts_windows_1dd2af29-63ea-4905-a706-74e12fded9f6.wav",
+    "metadata": {
+      "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+      "concept_description": "따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요.",
+      "situation_description": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사",
+      "avatar_script_text": "",
+      "driven_script": {
+        "source": "generated_profile",
+        "language": "ko",
+        "text": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사. 임실호국원님을 기억하며, 가족 여행 사진과 함께 나눈 따뜻한 식사 시간의 마음을 따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요. 로 전합니다. 오늘도 가족의 마음 안에서 따뜻하게 기억하겠습니다."
+      }
+    },
+    "options": {
+      "motion_scope": "full_body",
+      "body_motion": true,
+      "camera_path": "gentle_orbit",
+      "spatial_consistency": "depth_pose_temporal",
+      "renderer": "3d_gaussian_splatting",
+      "diffusion_steps": "28",
+      "guidance_scale": "4.5",
+      "identity_lock": "high"
+    },
+    "expected_outputs": {
+      "video": "mp4",
+      "scene": [
+        "ply",
+        "splat",
+        "ksplat",
+        "glb",
+        "gltf"
+      ],
+      "contract": "The newest MP4 under output_dir is treated as the final avatar video."
+    }
+  },
+  "quality_gates": [
+    "identity_lock",
+    "temporal_depth_pose_consistency",
+    "full_body_or_upper_body_motion",
+    "family_review_required"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "provider": "diffusion_3dgs",
+  "mode": "local_contract_runner",
+  "note": "This runner preserves the backend contract for a diffusion + 3DGS engine. Replace the frame synthesis and 3D reconstruction sections with a trained model to produce true diffusion/3DGS output.",
+  "source_image": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\122be0c6-b160-4e5c-8eaf-2ea9af4728ca_KakaoTalk_20260514_140140966.jpg",
+  "reference_images": [],
+  "driven_audio": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\894f8d2b-72df-4d79-969a-ab11eaec87b9_남자웃음소리.wav",
+  "duration_seconds": 4.0,
+  "renderer": "3d_gaussian_splatting",
+  "spatial_consistency": "depth_pose_temporal",
+  "camera_path": "gentle_orbit",
+  "diffusion_steps": "28",
+  "guidance_scale": "4.5",
+  "identity_lock": "high",
+  "full_body_motion": true,
+  "upstream_manifest": {},
+  "quality_gates": [
+    "identity_lock",
+    "temporal_depth_pose_consistency",
+    "full_body_or_upper_body_motion",
+    "family_review_required"
+  ]
+}

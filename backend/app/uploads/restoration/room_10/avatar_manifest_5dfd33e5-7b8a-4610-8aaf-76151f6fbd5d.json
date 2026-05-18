@@ -1,0 +1,13 @@
+{
+  "title": "임실호국원 AI memorial avatar package",
+  "memories": "가족 여행 사진과 함께 나눈 따뜻한 식사 시간",
+  "concept_description": "따뜻한 가족 앨범 느낌으로, 생전의 자연스러운 미소와 차분한 분위기를 살려 주세요.",
+  "situation_description": "가족에게 오랜만에 안부를 전하는 차분한 추모 인사",
+  "avatar_script_text": "산아.. .산아  지리산 중에 노고단아...내가 다시왔노라...반가이 맞아주게나",
+  "scene_count": 1,
+  "outputs": [
+    "mp4_video",
+    "uploaded_voice_track",
+    "avatar_manifest"
+  ]
+}

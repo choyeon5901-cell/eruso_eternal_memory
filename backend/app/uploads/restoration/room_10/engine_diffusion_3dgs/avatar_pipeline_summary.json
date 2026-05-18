@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "mode": "local_motion_preview",
+  "model_status": "placeholder_until_real_diffusion_3dgs_model_is_installed",
+  "video": "C:\\GitHub\\04-01. eruso_eternal_memory\\backend\\app\\uploads\\restoration\\room_10\\engine_diffusion_3dgs\\avatar_diffusion_3dgs.mp4",
+  "duration_seconds": 27.104172,
+  "renderer": "3d_gaussian_splatting",
+  "spatial_consistency": "depth_pose_temporal",
+  "full_body_motion": true
+}
