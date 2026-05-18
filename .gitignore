@@ -1,0 +1,8 @@
+.gradle/
+**/checkpoints/
+**/venv/
+**/weights/
+*.pth
+*.ckpt
+*.pkl
+*node_modules/

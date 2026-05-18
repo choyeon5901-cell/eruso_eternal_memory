@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 from pathlib import Path
+=======
+﻿from pathlib import Path
+>>>>>>> dbdbc7421db3b7ad72a85662e9919b1d05bc8d57
 
 path = Path("app/services/avatar_pricing.py")
 lines = path.read_text(encoding="utf-8").splitlines()

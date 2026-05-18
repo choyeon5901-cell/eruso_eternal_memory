@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 from __future__ import annotations
+=======
+﻿from __future__ import annotations
+>>>>>>> dbdbc7421db3b7ad72a85662e9919b1d05bc8d57
 
 import os
 

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 import os
+=======
+﻿import os
+>>>>>>> dbdbc7421db3b7ad72a85662e9919b1d05bc8d57
 import requests
 
 from fastapi import APIRouter, HTTPException, Query
